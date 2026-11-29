@@ -9,7 +9,7 @@
 |---|---|
 | **Group number** | 36 |
 | **Topic number & title** | Clothing Store |
-| **Repository** | [<!-- https://github.com/<user>/louder-store -->](https://github.com/0x00ctrl/Web-assignment3) |
+| **Repository** | [Web Assignment 3](https://github.com/0x00ctrl/Web-assignment3) |
 | **Video** | <!-- Google Drive / YouTube link --> |
 | **Live site (Vercel)** | https://louder-store.vercel.app |
 

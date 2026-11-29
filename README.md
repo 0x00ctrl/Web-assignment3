@@ -17,9 +17,9 @@
 
 | Name | Roll number |
 |---|---|
-| Abrar | 23i2087 |
+| Abrar | 23i-2087 |
 | Rafay | 23i-2008 |
-| Hamza | 23i2111 |
+| Hamza | 23i-2111 |
 
 ## What the app is
 

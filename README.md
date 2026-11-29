@@ -2,6 +2,9 @@
 
 **Web Assignment 3 — Next.js Frontend**
 
+<img width="1920" height="957" alt="image" src="https://github.com/user-attachments/assets/93bfa9b3-ba5b-4bbb-ae28-9c5c4acb3920" />
+
+
 | | |
 |---|---|
 | **Group number** | 36 |
